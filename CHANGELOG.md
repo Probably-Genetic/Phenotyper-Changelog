@@ -7,43 +7,13 @@ Released: 2026-12-04T18:33:16Z
 
 ## What's Changed
 
- * : Open PRs automatically for new Docker image versions in terraform 
+ * Add same-day-appointments
 
- * : Add same-day-appointments flag and lead-time override 
+ * Remove the genetic test processing icon to reduce confusion 
 
- *  Replace JumboSelect component 
+ * Better support HEIC images in file analysis 
 
- * : Update Criteria Predictor model to gpt-6.2-sol 
-
- * remove the genetic test processing icon to reduce confusion 
-
- *  Small Bearded Dragon UI Cleanups 
-
- * Bump retool to 4.34.19-stable-hardened 
-
- * : Let wes_pipeline CI prune the machine images it built 
-
- * : Add an on-demand Batch queue for the longest genome steps 
-
- * : Move prod Batch compute environments to the encrypted Batch image 
-
- * : Build plugin sample sheet rows 
-
- * : Hydra: decode HEIC images in file analysis 
-
- * : Let the sequencing service read each release's pipeline list 
-
- * : Plan a sample's primary and plugin runs from the release's pipeline list 
-
- * : Fix order transition events for rejected orders 
-
- * : Recover the SSM patch manager and make it patch, reboot and alert 
-
- *  Prime Dragon a11y tests 
-
-## New Contributors
-
- * @hhunterzinck-pg made their first contribution in https://github.com/Probably-Genetic/Phenotyper/pull/5925
+ * Fix analytics for rejected orders 
 
 
 ---
@@ -53,13 +23,9 @@ Released: 2026-12-03T18:27:46Z
 
 ## What's Changed
 
- *  hide genetic test on file upload 
+ * Hide genetic test on file upload 
 
- * : Record pipeline versions and per-sample results in the sequencing service 
-
- * : Run a pipeline sheet as a Temporal workflow 
-
- *  Arpa-h clean up from betty feedback and more 
+ * ARPA-H flow clean up from expert feedback
 
 
 
@@ -70,12 +36,7 @@ Released: 2026-12-03T17:54:51Z
 
 ## What's Changed
 
- *  Update file upload and genetic test styling 
-
- *  Migrate refetchInterval 
-
- *  Turn off auto pay for reconcile and add pag tester milestone 
-
+ * Update file upload and genetic test styling 
 
 
 ---
@@ -85,26 +46,11 @@ Released: 2026-12-03T17:01:09Z
 
 ## What's Changed
 
- *  Use sex assigned at birth copy 
+ * Use sex assigned at birth copy 
 
- *  Only show genetic test on the genetic test page 
+ * Only show genetic test on the genetic test page 
 
- * Remove unused IsProbablyGeneticUser permission 
-
- *  BeardedDragonUI restricted import lint rule 
-
- * : Keep EHR face-sheet content out of Sentry error reports 
-
- *  save original facial file upload name 
-
- * Remove duplicate arkana workflow report ready notification 
-
- *  Add research variant to GetStarted 
-
- * Stop symptom resets from deleting patient-uploaded files 
-
- * : Attach documents, Stripe ID, comparators, guardian and medical necessity to the SteadyMD intake 
-
+ * Add research variant to GetStarted 
 
 
 ---
@@ -114,16 +60,9 @@ Released: 2026-12-02T23:07:24Z
 
 ## What's Changed
 
- * Add filter to patient files to only show genetic tests + status 
+ * Show an enable-cookies message when the browser blocks storage 
 
- *  Show an enable-cookies message when the browser blocks storage 
-
- * : Add ENABLE_EHR_FACESHEET flag and gate Hydra face-sheet code 
-
- * : Add SteadyMD intake types and order fields 
-
- * : Build an IPS face sheet from EHR records (core sections) 
-
+ * Build an IPS face sheet from EHR records
 
 
 ---
@@ -133,17 +72,11 @@ Released: 2026-12-02T21:36:34Z
 
 ## What's Changed
 
- * : Run production head jobs only from release code archives 
+ * Show PoA and guardianship users appointment slots 7 business days out to allow time for verification
 
- * : Show POA and guardianship users appointment slots 7 business days out 
+ * ARPA-H dashboard cards 
 
- * Route the insurance flow from one step list (3/3) 
-
- *  ARPA H dashboard cards 
-
- * : Keep the prod Service Node on t3.small in Terraform 
-
- *  Route arpa h qualified users after reengagement 
+ * Route ARPA-H qualified users after reengagement 
 
 
 
@@ -154,34 +87,9 @@ Released: 2026-12-02T00:26:00Z
 
 ## What's Changed
 
- * Thomas/pro 13707 reconcile incentives api 
-
- * Tell prepare-pr that branches get their own Storybook deploy 
-
  * Change hallmark phenotypes to sentence case 
 
- * Call the reconcile api when submitting research pages 
-
- * : Require ARPA-H consent for PAG and research-intent patients 
-
- * Thomas/pro 13707 reconcile incentives hydra 
-
- * : Hydra: register an EHR face sheet with its text 
-
- * : Let the validation eval script take image detail and save reasoning 
-
- * Record where the insurance flow sends each patient today (1/3) 
-
- *  allow person with no age aprah 
-
- * Add declarative insurance flow routing, not used yet (2/3) 
-
- * Require internal auth on Hydra's file request generation endpoint 
-
- * : Summarize face sheets without overwriting their EHR text 
-
- * : Let admins override Ambry portal order data without the scraper overwriting it 
-
+ * Require ARPA-H consent for PAG and research-intent patients 
 
 
 ---
@@ -191,29 +99,9 @@ Released: 2026-12-01T17:54:56Z
 
 ## What's Changed
 
- * Change dev identity test name to John Doe 
+ * Show the realtime GC card to patients who picked video 
 
- *  Migrate genetic testing history 
-
- * Add api for getting missing modules info internally 
-
- * : Enforce a FIPS TLS 1.2+ policy on the Retool load balancer 
-
- * : Let the sequencing service submit and watch production pipeline runs 
-
- * Thomas/pro 13707 reconcile api 
-
- * : Add a dev head job that cannot write to the canonical bucket 
-
- * updating missing modules with arpa supplement + incentive 
-
- * : Show the realtime GC card to patients who picked video 
-
- * : Require ARPA-H eligibility before incentive payments 
-
- * : Add a Storybook story for the secondary findings consent page 
-
- * Consolidate pg-web onto a single ESLint config 
+ * Require ARPA-H eligibility before incentive payments 
 
 
 
