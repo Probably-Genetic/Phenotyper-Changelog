@@ -1,3 +1,112 @@
+# Changelog - Week of December 07, 2026
+
+## Recent Releases
+
+### v1.646.0
+Released: 2026-12-04T18:33:16Z
+
+## What's Changed
+
+ * Add same-day-appointments
+
+ * Remove the genetic test processing icon to reduce confusion 
+
+ * Better support HEIC images in file analysis 
+
+ * Fix analytics for rejected orders 
+
+
+---
+
+### v1.645.0
+Released: 2026-12-03T18:27:46Z
+
+## What's Changed
+
+ * Hide genetic test on file upload 
+
+ * ARPA-H flow clean up from expert feedback
+
+
+
+---
+
+### v1.644.0
+Released: 2026-12-03T17:54:51Z
+
+## What's Changed
+
+ * Update file upload and genetic test styling 
+
+
+---
+
+### v1.643.0
+Released: 2026-12-03T17:01:09Z
+
+## What's Changed
+
+ * Use sex assigned at birth copy 
+
+ * Only show genetic test on the genetic test page 
+
+ * Add research variant to GetStarted 
+
+
+---
+
+### v1.642.0
+Released: 2026-12-02T23:07:24Z
+
+## What's Changed
+
+ * Show an enable-cookies message when the browser blocks storage 
+
+ * Build an IPS face sheet from EHR records
+
+
+---
+
+### v1.641.0
+Released: 2026-12-02T21:36:34Z
+
+## What's Changed
+
+ * Show PoA and guardianship users appointment slots 7 business days out to allow time for verification
+
+ * ARPA-H dashboard cards 
+
+ * Route ARPA-H qualified users after reengagement 
+
+
+
+---
+
+### v1.639.0
+Released: 2026-12-02T00:26:00Z
+
+## What's Changed
+
+ * Change hallmark phenotypes to sentence case 
+
+ * Require ARPA-H consent for PAG and research-intent patients 
+
+
+---
+
+### v1.638.0
+Released: 2026-12-01T17:54:56Z
+
+## What's Changed
+
+ * Show the realtime GC card to patients who picked video 
+
+ * Require ARPA-H eligibility before incentive payments 
+
+
+
+---
+
 # Changelog - Week of November 30, 2026
 
 ## Recent Releases
