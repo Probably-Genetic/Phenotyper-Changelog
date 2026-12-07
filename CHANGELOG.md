@@ -1,3 +1,264 @@
+# Changelog - Week of November 30, 2026
+
+## Recent Releases
+
+### v1.637.0
+Released: 2026-11-30T16:41:00Z
+
+## What's Changed
+
+ * missing modules can count tests we have done for patients 
+
+ * dynamically change text for arpa-h patients 
+
+
+
+---
+
+### v1.636.0
+Released: 2026-11-25T23:48:38Z
+
+## What's Changed
+
+ * Use gpt-5.6-luna for document validation 
+
+ * Let the prepare-pr skill open a PR after approval 
+
+ * Re-engagement flow implementation 
+
+
+
+---
+
+### v1.635.0
+Released: 2026-11-25T21:01:54Z
+
+## What's Changed
+
+ * Cleanup StatusCard 
+
+ * Keep utm tags when going from sign up to log in 
+
+ * Research intent copy updates
+
+ * Return to the genetic test research page if genetic test fails 
+
+
+---
+
+### v1.634.0
+Released: 2026-11-24T23:05:29Z
+
+## What's Changed
+
+ * Update copy for arpa-h/research flow 
+
+ * Update patient education auto enroll copy 
+
+ * Route legacy PAG patient to arpa-h flow
+
+ * Display status of EHR in sidebar
+
+ * Add animated transitions to intake
+
+
+---
+
+### v1.633.0
+Released: 2026-11-24T19:03:26Z
+
+## What's Changed
+
+ * Add the Review & confirm step after missing data 
+
+ * Review & confirm page with per-card save 
+
+ * Update OPQRST analytics
+
+ * Use "caregiver" wording with "family member" relationship type 
+
+ * Remove identity card from dashboard for the time being 
+
+
+
+---
+
+### v1.632.0
+Released: 2026-11-23T18:39:07Z
+
+## What's Changed
+
+ * Add patient education variant to GetStarted 
+
+ * Research required steps 
+
+ * Patient education InsuranceEntry & ComparatorInfoForm 
+
+ * Patient education booking screens 
+
+ * Patient Education DuoTrioGuidedChoice 
+
+ * Qualify ARPA-H on completed chat only 
+
+
+
+---
+
+### v1.631.0
+Released: 2026-11-19T21:52:11Z
+
+## What's Changed
+
+ *  Block insurance possible for PAG patients
+
+ *  Add intake intent step 
+
+ *  Rename "Unusual Facial Features" option 
+
+
+
+---
+
+### v1.630.0
+Released: 2026-11-19T17:48:34Z
+
+## What's Changed
+
+ * Accept research:genetic_test as a genetic test upload source 
+
+ * Flush Rudderstack on events to guarantee sends 
+
+
+
+---
+
+### v1.629.0
+Released: 2026-11-18T22:43:31Z
+
+## What's Changed
+
+ * Don't show 500 for existing form response sponsor entries 
+
+ * Update questioner to put OPQRST as follow ups 
+
+ * Add HIPAA copy to the symptom select intake step 
+
+ * Check report files against portal before release 
+
+ * Add intent field to form_response 
+
+
+---
+
+### v1.628.0
+Released: 2026-11-17T22:25:47Z
+
+## What's Changed
+
+ * Emit scheduler:slots_viewed and show_more_times_clicked on the slot list 
+
+ * Track the PWN appointment slots offered to the patient 
+
+ * Add a parent or guardian and parental consent to orders 
+
+ * Update legacy components 
+
+
+
+---
+
+### v1.627.0
+Released: 2026-11-16T21:45:05Z
+
+## What's Changed
+
+ * Updating eligible age for apol1 program: 20 -> 10 
+
+ * Filter out facebook errors likely from crawlers 
+
+
+---
+
+### v1.626.0
+Released: 2026-11-14T00:07:25Z
+
+## What's Changed
+
+ * Pin the common conditions the clinical review chose 
+
+ * Capture PAG utm tags on sign up and login front end 
+
+ * Fix typeahead gaps in diagnosis index search 
+
+
+---
+
+
+### v1.623.0
+Released: 2026-11-12T20:00:56Z
+
+## What's Changed
+
+ * Create and track kits from matched shipments 
+
+ * Improve diagnosis search
+
+ * Update secondary findings 
+
+ * Find doctors when patients type "Dr" or credentials around the name 
+
+
+---
+
+### v1.622.0
+Released: 2026-11-11T23:55:31Z
+
+## What's Changed
+
+ * Removing error for patient synthesis threshold 
+
+
+---
+
+
+### v1.620.0
+Released: 2026-11-11T17:53:56Z
+
+## What's Changed
+
+ * Alert patient success when a kit can't be matched
+
+ * Intake wizard value prop experiment 
+
+ * Conversation animated progress bar 
+
+
+
+---
+
+### v1.619.0
+Released: 2026-11-10T17:07:03Z
+
+## What's Changed
+
+ * Find doctors when the first letter of the name is mistyped 
+
+ * Find doctors when the half-typed last word has a typo 
+
+ * Keep relatives' diagnoses out of the insurance tier reasoning 
+
+ * Add Fasten EHR integration
+
+ * Let patients add a diagnosis that isn't listed 
+
+ * Track kits with two return labels and keep Shippo status moving forward 
+
+
+---
+
+
+---
+
 # Changelog - Week of November 09, 2026
 
 ## Recent Releases
