@@ -9,7 +9,7 @@ Released: 2026-11-30T16:41:00Z
 
  * missing modules can count tests we have done for patients 
 
- *  dynamically change text for arpa-h patients 
+ * dynamically change text for arpa-h patients 
 
 
 
@@ -20,13 +20,11 @@ Released: 2026-11-25T23:48:38Z
 
 ## What's Changed
 
- * : Use gpt-5.6-luna for document validation 
+ * Use gpt-5.6-luna for document validation 
 
  * Let the prepare-pr skill open a PR after approval 
 
- *  Re-engagement flow implementation 
-
- * Add ArpahConsentView to storybook 
+ * Re-engagement flow implementation 
 
 
 
@@ -37,30 +35,13 @@ Released: 2026-11-25T21:01:54Z
 
 ## What's Changed
 
- * : Remove Node.js and the caprover CLI from the service node after setup 
-
- *  Cleanup StatusCard 
+ * Cleanup StatusCard 
 
  * Keep utm tags when going from sign up to log in 
 
- *  Intake research intent copy 
+ * Research intent copy updates
 
- *  Fixing up some copy and styling and behavior 
-
- *  Re-engagement backend cleanup 
-
- * : Require TLS 1.2+ on the Retool load balancer 
-
- *  Return to the genetic test research page if genetic test fails 
-
- *  Add linting rules for no print and console.logs 
-
- * no console 
-
- *  Clean up status utils 
-
- *  Move lab test values into bearded-dragon 
-
+ * Return to the genetic test research page if genetic test fails 
 
 
 ---
@@ -70,20 +51,15 @@ Released: 2026-11-24T23:05:29Z
 
 ## What's Changed
 
- *  Update copy to match figma for arpa-h/research flow 
-
- * : Remove the unused bioinformatics dev box 
+ * Update copy for arpa-h/research flow 
 
  * Update patient education auto enroll copy 
 
- * Route legacy pag patient to arpa-h flow 
+ * Route legacy PAG patient to arpa-h flow
 
- *  EHR sidebar status 
+ * Display status of EHR in sidebar
 
- *  Intake animated transitions 
-
- * : Add a script to run document validation on files with a chosen prompt 
-
+ * Add animated transitions to intake
 
 
 ---
