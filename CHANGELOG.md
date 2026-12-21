@@ -1,3 +1,599 @@
+# Changelog - Week of December 21, 2026
+
+## Recent Releases
+
+### v1.666.0
+Released: null
+
+## What's Changed
+
+ * : Correct StatusCard headlines for completed lab steps 
+
+ * : Hide the "Other available times" heading when no other days follow 
+
+ *  Patient education GeneticHistory and PreviouslyDiagnosed copy 
+
+ *  Patient Education SymptomAssessment copy 
+
+ * : Remove exclamation marks from StatusCard kit headlines 
+
+ * : Dashboard copy fixes (, , , , ) 
+
+ * : Match APOL1 marketing event criteria to the Vertex offer 
+
+---
+
+### v1.665.0
+Released: 2026-12-18T21:56:52Z
+
+## What's Changed
+
+ * : Save the SteadyMD terms consent when an async review is sent 
+
+ * : Send the accepted SteadyMD terms to SteadyMD as a consent claim 
+
+ * : Dev panel: fail the async review ID check and records import 
+
+ * : Dev "Connect records" makes a face sheet from sample records 
+
+ * : Make the SteadyMD letter and Medical Necessity before the order starts 
+
+ * : Dev shortcut gives a finished relative their details 
+
+ * Document how to add new events to Iterable's data schema 
+
+ * : Fix "gift card" typo in ARPA-H invite card 
+
+ * : Show Pending eyebrow on Pending Approval 
+
+ * : Send an event when the starting-soon tile is shown 
+
+ * : Pull the slot picker's callbacks out of the JSX 
+
+ *  Ask for patient intent when adding new patient 
+
+
+
+---
+
+### v1.664.0
+Released: 2026-12-18T19:04:16Z
+
+## What's Changed
+
+ * : Fix the High findings from the doc/code consistency audit 
+
+ *  Refactor FlowHeader and add layout stories 
+
+ * : Always show the same-day experience 
+
+ *  Add SymptomAssessment stories 
+
+ * : Offer today's soonest slot as a call now 
+
+ *  Add missing Prime Dragon stories 
+
+
+
+---
+
+### v1.663.0
+Released: 2026-12-18T00:16:35Z
+
+## What's Changed
+
+ *  remove preferred lab setting from health 
+
+ *  Add lab testing reason to insurance_reimbursement:referral_created 
+
+ * : Review and rewrite smart filter insurance tests 
+
+ * : Wait for the EHR face sheet before starting a SteadyMD order 
+
+ * : Ask for the parent's date of birth and send it to SteadyMD 
+
+ *  Add genetic history stories 
+
+ * : Make the same-day lead time an env var, default 0 
+
+ *  Move the PWN redirect out of render on the schedule page 
+
+ * : Move SlotPicker out of the schedule-select route 
+
+
+
+---
+
+### v1.662.0
+Released: 2026-12-17T17:56:49Z
+
+## What's Changed
+
+ * Bump retool to 4.34.21-stable-hardened 
+
+ *  Update terraform to archive mezmo logs 
+
+ * : Run document validation through the OpenAI Agents SDK 
+
+ * : Re-enable biotech portal for existing users, remove signup 
+
+ *  Add and use Prime Dragon Spinner 
+
+ * Fix Hydra tests: compare_lmn.py imports the renamed OpenAI request loggers 
+
+ *  Fix MissingDetails flash 
+
+ * : Write the async review records and ID check failure states, and require records before Send 
+
+ * : Split the face sheet builder into a package 
+
+ * : Add the shared pieces the new face sheet sections use 
+
+ * : Build Diagnostic Results and Vital Signs from EHR records 
+
+ * : Build Procedures, Devices, Alerts and Functional Status from EHR records 
+
+ * : Ask async patients for relatives they skipped before HIPAA 
+
+ * : Dev panel: Force insurance flow creates a seizure referral 
+
+ * : Recheck async review eligibility when the Review step changes the DOB 
+
+ * : E2E for SteadyMD async review rules, one failing rule at a time 
+
+ * : E2E: changing the DOB to an adult's on Review details turns off async review 
+
+ * : Build the storage admin principal list in one module 
+
+ *  Remove InputMask component 
+
+ * : Link the approved card's cost estimator as text 
+
+ *  Add storybook skill and gap test 
+
+
+
+---
+
+### v1.661.0
+Released: 2026-12-16T18:52:32Z
+
+## What's Changed
+
+ * : E2E for no async review card after choosing a call, and a required insurance card 
+
+ * : SteadyMD-branded letter of medical necessity PDF 
+
+ * No follow up comments in doc files 
+
+ * Fix PWN phone call copy 
+
+
+
+---
+
+### v1.660.0
+Released: 2026-12-16T00:47:54Z
+
+## What's Changed
+
+ * Order lab management command 
+
+
+
+---
+
+### v1.659.0
+Released: 2026-12-15T23:08:20Z
+
+## What's Changed
+
+ * : Add SteadyMD platform events SQS queue (production) 
+
+ * : Run the Nextflow head job in private subnets 
+
+ *  Clean up details-review-confirm experiment 
+
+ *  Delete the RAPID patient selector page 
+
+ * : Offer SteadyMD async review to pediatric seizure patients, 2 to 17, with a parent 
+
+ * : Only offer SteadyMD async review on plans that don't need a live consult 
+
+ * Restrict Metabase to the office IP 
+
+
+
+---
+
+### v1.658.0
+Released: 2026-12-15T18:22:43Z
+
+## What's Changed
+
+ *  Add mask prop to InputText 
+
+ * : Match the async review & send page to its Figma frame 
+
+ * : Check every async review dashboard state in e2e 
+
+ * : Let the sequencing service tag what a head job submit names 
+
+ * : Post pipeline messages to pg-bot-sequencing and flag the ones that need action 
+
+ * : Sync SteadyMD order status to Hydra engagement 
+
+ * : E2E async review through the real SteadyMD order 
+
+ * : SteadyMD terms checkbox before sending an async review 
+
+ *  Add MSW to storybook and enable bearded-dragon story tests in CI 
+
+ * Add runbook for rotating the Retool PG-API-TOKEN JWTs 
+
+ *  Enable a11y tests in bearded dragon 
+
+ * SteadyMD async 1/5: dashboard cards match Figma (badges, View status, cost link) 
+
+ * SteadyMD async 2/5: Book a call once the review has an outcome 
+
+ * SteadyMD async 3/5: comparators and records steps not hidden 
+
+ * SteadyMD async 4/5: SteadyMD secondary findings document 
+
+ * SteadyMD async 5/5: needs_more_info status end to end 
+
+ * SteadyMD async 6/6: e2e coverage for the QA doc, and two fixes it found 
+
+ * : Add the SteadyMD letter of medical necessity generator to hydra 
+
+ *  Clean up patient education flag 
+
+
+
+---
+
+### v1.657.0
+Released: 2026-12-14T16:57:19Z
+
+## What's Changed
+
+ * : Add SteadyMD version of the comparator consent policy 
+
+ * : Show the SteadyMD comparator consent on SteadyMD referrals 
+
+ * Remove unused Hydra OTP login endpoints 
+
+ * Stop listing unlinked patients to anonymous callers, lock down reset-password 
+
+
+
+---
+
+### v1.656.0
+Released: 2026-12-14T02:23:36Z
+
+## What's Changed
+
+ * Gate the biotech portal API behind a setting and deactivate on prod 
+
+ * Lock down legacy auth endpoints 
+
+ * Fix S3 server access log delivery 
+
+ * Return 403 for invalid internal JWTs and test internal route auth 
+
+
+
+---
+
+### v1.655.0
+Released: 2026-12-13T22:29:24Z
+
+## What's Changed
+
+ * : Show async patients a not-finished card on their dashboard (SteadyMD 13/n) 
+
+ * : Link comparators to the SteadyMD episode like the parent 
+
+ * Dev panel shortcuts for testing async review locally (ID check, records, relatives) 
+
+ * : Parse Ambry's Mode of Inheritance into Variant.inheritance 
+
+ *   Add setting lab preferred via env variable 
+
+ * : Tell async patients when their review waits on relatives' consent (SteadyMD 14/n) 
+
+ * : Hide the appointments page from async review patients (SteadyMD 18/n) 
+
+ * : Async review outcome cards on the dashboard (frontend) 
+
+ * : Backfill a released plugin version over finished primary samples 
+
+ * Keep the internal API signing key out of Sentry 
+
+ * Remove unauthenticated Hydra form response lookup 
+
+## New Contributors
+
+ * @ayang-pg made their first contribution in https://github.com/Probably-Genetic/Phenotyper/pull/5995
+
+
+---
+
+### v1.654.1
+Released: 2026-12-12T20:13:57Z
+
+(https://github.com/Probably-Genetic/Phenotyper/commit/e12de70aa7ecf9cbcfe80ab5e164ab0f36baa29c)
+
+
+---
+
+### v1.654.0
+Released: 2026-12-11T23:48:20Z
+
+## What's Changed
+
+ *  Remove delayed intake /survey pages 
+
+ * : Offer async review 
+
+ * : Look up CLIA labs through symptom-checker 
+
+ * Make rpa_service a standalone uv project 
+
+ * Add person_reference_id to relevant family diagnosis event 
+
+ * : Let async patients review and send their request (SteadyMD 11/n) 
+
+ *  Handle analytics timestamp in Celery 
+
+ * : Test the async review submit step (SteadyMD 11b/n) 
+
+ *  Add ButtonCards component 
+
+
+
+---
+
+### v1.653.0
+Released: 2026-12-11T18:28:58Z
+
+## What's Changed
+
+ * : Show EHR face sheets in the Patient History PDF 
+
+ * : Record terms of service consent on the few-questions page 
+
+ *  Block minors from signup 
+
+ * : Backfill terms of service consent 
+
+ * Remove arpa-h-research-supplemental-data-collection flag 
+
+ * : Share insurance PWN referral creation, and refuse it for async review (SteadyMD 7a/n) 
+
+ * : Let async patients switch to a call from any async step (SteadyMD 7b/n) 
+
+ * : Add e2e test for the ARPA-H research happy path 
+
+ * : Let a CLIA lab search say how many labs it wants 
+
+
+
+---
+
+### v1.652.0
+Released: 2026-12-10T21:44:42Z
+
+## What's Changed
+
+ * : Add terms of service consent policy 
+
+ *  Remove identity verification on account page 
+
+
+
+---
+
+### v1.651.0
+Released: 2026-12-10T21:25:53Z
+
+## What's Changed
+
+ * : Render a human-readable EHR face sheet from the saved IPS 
+
+ *  Clear physician search when someone adds a physician manually 
+
+ * : Add consent claims, testing type and file IDs to SteadyMD intake 
+
+ * Bump retool to 4.34.20-stable-hardened 
+
+ * : Load the CMS CLIA lab list into OpenSearch 
+
+ * : Ask async patients to connect their medical records (SteadyMD 6/n) 
+
+ *  Updating utm tags for pags 
+
+ * : Migrate rpa_service from Poetry to uv 
+
+ * : Start SteadyMD orders once comparators finish 
+
+ * : Add physician_network to comparator consent request event 
+
+ * : Add an internal CLIA lab search endpoint 
+
+ * Ignore Turborepo cache at the repo root 
+
+ * : Let wes_pipeline release CI create new image repositories 
+
+ * : Remove the old pipeline SQS queue and its last producer 
+
+ * : Add commands to try the SteadyMD comparator flow 
+
+ *  Use single masked field for DOB input 
+
+ *  Emit event on consent answer 
+
+ * Add how-to for adding a new informed consent version 
+
+ * : Send comparator details to SteadyMD in the intake 
+
+ * : Send the lab portal link in the SteadyMD intake 
+
+ * : Report why the genetic report sync gave up 
+
+ * : Add a CLIA lab search to the symptom-checker client 
+
+ * : Start the pipeline daily for samples a lab trigger missed 
+
+ *  Intake more screens QA fixes 
+
+
+
+---
+
+### v1.650.0
+Released: 2026-12-09T19:06:09Z
+
+## What's Changed
+
+ * : Gather the SteadyMD intake data from symptom-checker 
+
+ *  Intake add "more steps" skeleton flow 
+
+ * : Ask async patients to verify their identity with Stripe (SteadyMD 5b/n) 
+
+ * Bump black and isort pre-commit hooks to python-linter:3.12 
+
+ *  Consolidate missing modules 
+
+ * : Add start_steadymd_workflow to test SteadyMD orders 
+
+ *  Add new screens for "Intake more steps"  
+
+ *  Intake "more screens" experiment copy 
+
+ *    betty clean up 3 
+
+ *  iterable identify to expose intent and patient type 
+
+ *  Show when file upload has completed on dashboard 
+
+ * fixing copy in e2e test for loading product offering page 
+
+ * Send no zygosity to PWN when Ambry's Genotype is N/A 
+
+
+
+---
+
+### v1.649.0
+Released: 2026-12-08T21:36:27Z
+
+## What's Changed
+
+ *  Route legacy pag patients 
+
+ * : Rename the select-page slot tests and add analytics-failure tests 
+
+ * : Collect the insurance card in the async flow, and keep it from PWN (SteadyMD 4b/n) 
+
+ * : Pull the identity verification step into a shared panel (SteadyMD 5a/n) 
+
+ * : Fix invalid CSS border in email template 
+
+ * : Remove the realtime GC card and the fake door 
+
+ * : Rename PWN_NON_REALTIME_SLOT_MIN_LEAD_HOURS 
+
+ *  Rename /finish to /collect-missing 
+
+ *  Clean up patient dashboard to match few questions 
+
+ * Fix the docs index check failing in git hooks from a linked worktree 
+
+
+
+---
+
+### v1.648.0
+Released: 2026-12-07T23:02:33Z
+
+## What's Changed
+
+ * : Start a Broad sample's pipeline when its files arrive 
+
+ * Add python/django skills and linting rules to help with agent bloat and direction 
+
+ * : Add same-day and POA properties to scheduler events 
+
+ * : Remove the old SQS-based WES pipeline 
+
+ * Match Linear ticket IDs in release notes in any case 
+
+ * Document the feature_flags test decorator in the Django standards 
+
+ * : Let eligible patients choose async review or a live call (SteadyMD 2/n) 
+
+ * : Pick the pipeline runner per environment, with a fake for staging 
+
+ * : Ask async patients for a secondary findings answer (SteadyMD 3/n) 
+
+ * : Warn in Slack when a head job waits too long for Batch to start it 
+
+ * : Enforce SSL/TLS connections on the Retool RDS instance 
+
+ * : Pull the insurance card form into a shared hook and fields (SteadyMD 4a/n) 
+
+ * Fix the fake insurance flow context in tests 
+
+ * : Post every finished sample to Slack while a lab is first turned on 
+
+ * : Save the EHR face sheet after each Fasten sync 
+
+ * : Test the face-sheet step and the cached-PDF refresh 
+
+ * : Hide EHR face sheets from the patient's file list and delete route 
+
+
+
+---
+
+### v1.647.0
+Released: 2026-12-07T17:44:26Z
+
+## What's Changed
+
+ *  Add polling to the genetic test page 
+
+ * Stop analytics SDK threads from hanging the test process at exit 
+
+ * : Read the EHR's own IPS summary from a Fasten export 
+
+ * Add feature_flags test decorator to the experimenter lib 
+
+ * : Stop erroring on unpaid incentives when auto-pay is off 
+
+ * : Add the same-day callout card to the appointment picker 
+
+ * : Add SteadyMD async review as a product offering (SteadyMD 1/n) 
+
+ * Use the feature_flags decorator in the same-day appointment tests 
+
+ * : Tag bookings with lead time and the same-day flag 
+
+ * Bump E2E Playwright to 1.65.2 so it installs on Ubuntu 26.04 runners 
+
+ * chore(deps): bump linear/linear-release-action from 0.18.2 to 0.18.3 
+
+
+
+---
+
+
+---
+
 # Changelog - Week of December 07, 2026
 
 ## Recent Releases
