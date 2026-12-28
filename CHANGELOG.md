@@ -1,3 +1,378 @@
+# Changelog - Week of December 28, 2026
+
+## Recent Releases
+
+### v1.669.3
+Released: 2026-12-26T21:50:05Z
+
+
+
+---
+
+### v1.669.2
+Released: 2026-12-26T04:49:28Z
+
+
+
+---
+
+### v1.669.1
+Released: 2026-12-23T18:30:11Z
+
+
+
+---
+
+### v1.669.0
+Released: 2026-12-22T01:36:01Z
+
+## What's Changed
+
+ * Improve syncing of patient information for lab referrals 
+
+ * Security improvements 
+
+ * Fix zygosity on lab referrals for copy number gains 
+
+
+
+---
+
+### v1.668.0
+Released: 2026-12-22T00:07:55Z
+
+## What's Changed
+
+ * Security improvements 
+
+ * Tell patients when the selected appointment time has passed 
+
+ * Add a loading placeholder to the appointment time picker 
+
+ * Refresh appointment times without reloading the page 
+
+ * Show rebooked appointments in the patient portal 
+
+ * Add a progress bar to patient education 
+
+
+
+---
+
+### v1.667.0
+Released: 2026-12-21T21:13:49Z
+
+## What's Changed
+
+ * Add specific symptom groups and update age of onset copy in patient education 
+
+ * Show research information on the dashboard when more information is needed 
+
+
+
+---
+
+### v1.666.0
+Released: 2026-12-21T17:31:26Z
+
+## What's Changed
+
+ * Dashboard copy fixes, including status headlines for completed lab steps 
+
+ * Hide the "Other available times" heading when no other days follow 
+
+ * Update genetic history, diagnosis and symptom assessment copy in patient education 
+
+ * Update APOL1 offer eligibility criteria 
+
+
+
+---
+
+### v1.665.0
+Released: 2026-12-18T21:56:52Z
+
+## What's Changed
+
+ * Implement terms consent for asynchronous medical reviews 
+
+ * Fix a typo in the ARPA-H invite card 
+
+ * Show a Pending label for orders awaiting approval 
+
+ * Ask for patient intent when adding a new patient 
+
+
+
+---
+
+### v1.664.0
+Released: 2026-12-18T19:04:16Z
+
+## What's Changed
+
+ * Always show the same-day appointment experience 
+
+ * Offer today's soonest appointment as a call now 
+
+
+
+---
+
+### v1.663.0
+Released: 2026-12-18T00:16:35Z
+
+## What's Changed
+
+ * Implement parent date of birth collection for asynchronous medical reviews 
+
+
+
+---
+
+### v1.662.0
+Released: 2026-12-17T17:56:49Z
+
+## What's Changed
+
+ * Improve document validation 
+
+ * Fix a flicker on the missing details screen 
+
+ * Include more EHR information in patient health summaries 
+
+ * Implement relative collection and eligibility rechecks for asynchronous medical reviews 
+
+ * Show the cost estimator as a link on the approval card 
+
+
+
+---
+
+### v1.661.0
+Released: 2026-12-16T18:52:32Z
+
+## What's Changed
+
+ * Implement a letter of medical necessity for asynchronous medical reviews 
+
+ * Fix phone call copy 
+
+
+
+---
+
+### v1.660.0
+Released: 2026-12-16T00:47:54Z
+
+## What's Changed
+
+ * Internal improvements 
+
+
+
+---
+
+### v1.659.0
+Released: 2026-12-15T23:08:20Z
+
+## What's Changed
+
+ * Implement asynchronous medical review eligibility for pediatric seizure patients and supported insurance plans 
+
+
+
+---
+
+### v1.658.0
+Released: 2026-12-15T18:22:43Z
+
+## What's Changed
+
+ * Implement the review and send page, including terms acceptance, for asynchronous medical reviews 
+
+ * Implement order status syncing, dashboard cards, the "needs more information" status and follow-up call booking for asynchronous medical reviews 
+
+ * Implement family member and records steps for asynchronous medical reviews 
+
+
+
+---
+
+### v1.657.0
+Released: 2026-12-14T16:57:19Z
+
+## What's Changed
+
+ * Implement family member consent for asynchronous medical reviews 
+
+ * Security improvements 
+
+
+
+---
+
+### v1.656.0
+Released: 2026-12-14T02:23:36Z
+
+## What's Changed
+
+ * Security improvements 
+
+
+
+---
+
+### v1.655.0
+Released: 2026-12-13T22:29:24Z
+
+## What's Changed
+
+ * Implement dashboard updates for asynchronous medical reviews, including outcomes, reminders and hiding the appointments page 
+
+ * Implement family member linking and consent notices for asynchronous medical reviews 
+
+ * Include mode of inheritance from lab reports 
+
+---
+
+### v1.654.1
+Released: 2026-12-12T20:13:57Z
+
+
+---
+
+### v1.654.0
+Released: 2026-12-11T23:48:20Z
+
+## What's Changed
+
+ * Remove the delayed intake survey pages 
+
+ * Implement the asynchronous medical review offer and request submission 
+
+
+
+---
+
+### v1.653.0
+Released: 2026-12-11T18:28:58Z
+
+## What's Changed
+
+ * Include EHR information in the Patient History PDF 
+
+ * Record terms of service consent during intake 
+
+ * Prevent minors from signing up 
+
+ * Implement switching from an asynchronous review to a call 
+
+
+
+---
+
+### v1.652.0
+Released: 2026-12-10T21:44:42Z
+
+## What's Changed
+
+ * Add terms of service consent 
+
+ * Remove identity verification from the account page 
+
+
+
+---
+
+### v1.651.0
+Released: 2026-12-10T21:25:53Z
+
+## What's Changed
+
+ * Add a readable health summary from EHR records 
+
+ * Clear the physician search when a physician is added manually 
+
+ * Implement medical record connection for asynchronous reviews 
+
+ * Use a single field for date of birth entry 
+
+ * Fixes to the new intake screens 
+
+
+
+---
+
+### v1.650.0
+Released: 2026-12-09T19:06:09Z
+
+## What's Changed
+
+ * Add more steps to the intake flow 
+
+ * Implement identity verification for asynchronous reviews 
+
+ * Show on the dashboard when a file upload has completed 
+
+ * Fix zygosity on lab referrals when the genotype is not available 
+
+
+
+---
+
+### v1.649.0
+Released: 2026-12-08T21:36:27Z
+
+## What's Changed
+
+ * Update routing for existing patients 
+
+ * Implement insurance card collection for asynchronous reviews 
+
+ * Remove the real-time genetic counseling card 
+
+ * Fix a border style in an email 
+
+ * Rename the finish page to collect missing information 
+
+ * Refresh the patient dashboard design 
+
+
+
+---
+
+### v1.648.0
+Released: 2026-12-07T23:02:33Z
+
+## What's Changed
+
+ * Implement the choice between asynchronous review and a live call, plus the secondary findings choice 
+
+ * Keep EHR health summaries up to date after each sync 
+
+
+
+---
+
+### v1.647.0
+Released: 2026-12-07T17:44:26Z
+
+## What's Changed
+
+ * Automatically refresh the genetic test page 
+
+ * Add a same-day callout to the appointment picker 
+
+ * Implement asynchronous medical review as a product offering 
+
+
+
+---
+
+
+---
+
 # Changelog - Week of December 07, 2026
 
 ## Recent Releases
